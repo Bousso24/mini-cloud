@@ -21,7 +21,7 @@ Power BI Desktop: Analytics
 CSV: 
 Docker: docker est une plateforme open source de conteneurisation qui permet d empaqueter une application et toutes ses dependances dans un conteneur leger et portable.
 
-## ÉTAPE 1 : créer l’application web locale
+## ÉTAPE 1 : créer l’application web locale 
 Creons un fichier app.py
 dans le fichier on va:
 -> Creer l appication web Flask
@@ -61,7 +61,7 @@ Creons maintenant notre fichier export_csv.py
 Ce script connecte une base SQLite, lit toutes les ventes, et les exporte dans un fichier CSV.
 
 CSV = Comma-Separated Values (Valeurs séparées par des virgules)
-* L'export CSV est une fonctionnalité qui permet de convertir des données (généralement depuis une base de données, un tableau, ou une application) vers un fichier texte où chaque ligne représente un enregistrement et les colonnes sont séparées par des virgules.
+* L'export CSV est une fonctionnalité qui permet de convertir des données généralement depuis une base de données, un tableau, ou une application vers un fichier texte où chaque ligne représente un enregistrement et les colonnes sont séparées par des virgules.
 
 L'export CSV est une fonctionnalité essentielle dans les applications de gestion car elle permet aux utilisateurs de récupérer leurs données pour les analyser dans leurs outils.
 on va installer la bibliotheque pandas,'pip install pandas'
@@ -82,3 +82,4 @@ Power BI est un outil de business intelligence (BI) créé par Microsoft qui per
 -> Créer des tableaux de bord (dashboards)
 -> Partager des rapports dynamiques
 
+Power Query est un outil de transformation de donnees qui vous permet de connecter d organiser et nettoyer avant de les charger dans power bi.

@@ -1,6 +1,6 @@
 from flask import Flask, request, render_template_string
 import sqlite3
-from datetime import datetime
+from datetime import datetime, timedelta
 app = Flask(__name__)
 def init_db():
     conn = sqlite3.connect("ventes.db")
@@ -38,8 +38,7 @@ def save():
     cur = conn.cursor()
     cur.execute(
     "INSERT INTO ventes (produit, quantite, prix, date_vente) VALUES (?, ?, ?, ?)",
-    (produit, quantite, prix, datetime.now())
-    )
+    (produit, quantite, prix, datetime.now() - timedelta(days=3) ))
     conn.commit()
     conn.close()
     return "Vente enregistrée avec succès"
